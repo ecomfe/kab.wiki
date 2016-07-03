@@ -21,12 +21,6 @@ KAB 命令参数
 
 当需要支持浏览器端 BDD 测试时，需要初始化测试配置文件。
 
-使用 [CSSHint](./CSSHint) 检查 `CSS` 代码的质量与风格。
-
-使用 [HTMLCS](./HTMLCS) 检查 `HTML` 代码的质量与风格。
-
-
-
 ### options
 
 | 名称 | 别名 | 值类型 | 默认值 | 说明 |
@@ -41,19 +35,6 @@ KAB 命令参数
 开始测试。当指定的 `pattern` 中包含 `Markdown` 文件时，将运行基于 `Benchmark.js` 的测试。
 
 ### options
-            'boolean': [
-                'debug', 'force', 'help', 'node', 'singleRun', 'sync', 'version', 'watch'
-            ],
-            'string': ['_', 'port', 'jasmine'],
-            'default': {
-                singleRun: true,
-                sync: true
-            },
-            'alias': {
-                h: 'help',
-                f: 'force',
-                v: 'version'
-            }
 
 | 名称 | 别名 | 值类型 | 默认值 | 说明 |
 | ---  | --- | ----- | ---- | ---- |
