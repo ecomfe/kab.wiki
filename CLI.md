@@ -38,6 +38,7 @@ KAB 命令参数
 
 | 名称 | 别名 | 值类型 | 默认值 | 说明 |
 | ---  | --- | ----- | ---- | ---- |
+|browsers|b|string|string[]|--|指定运行的浏览器名称，可以为一个或多个浏览器名称：（Chrome、Firefox、Opera、Safari、PhantomJS、IE）|
 |debug|--|boolean|false|是否允许直接抛出 `KAB` 的运行时错误|
 |jasmine|--|string|--|指定 jasmine 的版本|
 |node|--|boolean|false|指定是否在 Node.js 下运行测试|
