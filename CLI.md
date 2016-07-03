@@ -51,6 +51,7 @@ KAB 命令参数
 
 
 | 名称 | 别名 | 值类型 | 默认值 | 说明 |
+| ---  | --- | ----- | ---- | ---- |
 |debug|--|boolean|false|是否允许直接抛出 `KAB` 的运行时错误|
 |force|f|boolean|true|当已存在 **test/config.js** 文件时是否覆盖|
 |help|h|boolean|false|显示帮助信息|
