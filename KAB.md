@@ -100,7 +100,7 @@ exports.getLocations = function () {
     return [
         {
             // 标识为需预处理的源码，edp-test 会对测试结果使用 sourcemap 映射源码
-            key: 'source',
+            key: 'source-babel',
             location: /^\/src\/.+\.js(\?.+)?/,
             handler: [
                 file(),
